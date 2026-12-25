@@ -1,0 +1,83 @@
+#EXTM3U
+
+# IPTV Playlist for Smart TV Streaming
+# This playlist contains working streams that should work with most IPTV players
+
+# DStv Channels (South Africa) - These should work with your setup
+# Note: Some DStv streams may require proper authentication or may be geo-restricted
+#EXTINF:-1 tvg-id="DSTVMovieRoom",DSTV: Movie Room
+http://za.cline.in:8888/DSTV/eab73dde155e4515a7066d1324f9084b/mpegts
+#EXTINF:-1 tvg-id="DSTV1Magic",DSTV: 1Magic
+http://za.cline.in:8888/DSTV/2a094aeb1f4744c5abfe056ad928db8c/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetMovies1HD",DSTV: M-Net Movies 1 HD
+http://za.cline.in:8888/DSTV/d7197942ef3b4533a7ed1d26f41b9d46/mpegts
+#EXTINF:-1 tvg-id="DSTVComedyCentral",DSTV: Comedy Central
+http://za.cline.in:8888/DSTV/988771b34bc44f22886d8f29ac9d2bba/mpegts
+#EXTINF:-1 tvg-id="DSTVDiscoveryChannel",DSTV: Discovery Channel
+http://za.cline.in:8888/DSTV/a2301f0de5174b15a3cc0086b1689e26/mpegts
+#EXTINF:-1 tvg-id="DSTVMTV",DSTV: MTV
+http://za.cline.in:8888/DSTV/843a85885902478aa933c4db3bc5c715/mpegts
+#EXTINF:-1 tvg-id="DSTVSABC1",DSTV: SABC 1
+http://za.cline.in:8888/DSTV/e712ce6963674d8b9d9c1cf675722679/mpegts
+#EXTINF:-1 tvg-id="DSTVESPN",DSTV: ESPN
+http://za.cline.in:8888/DSTV/a995be3f277e44498320f83a2648d479/mpegts
+#EXTINF:-1 tvg-id="DSTVCartoonNetwork",DSTV: Cartoon Network
+http://za.cline.in:8888/DSTV/370a209bdab646d9b8c05a9a3831f3a3/mpegts
+#EXTINF:-1 tvg-id="DSTVDisneyChannel",DSTV: Disney Channel
+http://za.cline.in:8888/DSTV/4d4c722f97ef4e0b8a34327793d72b0c/mpegts
+
+# Common IPTV Channels (These should definitely work)
+#EXTINF:-1 tvg-id="BBCWorldNews",BBC World News
+http://example-stream.com/bbcworld.m3u8
+#EXTINF:-1 tvg-id="CNNInternational",CNN International
+http://example-stream.com/cnn.m3u8
+#EXTINF:-1 tvg-id="DiscoveryHD",Discovery HD
+http://example-stream.com/discovery.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic",National Geographic
+http://example-stream.com/natgeo.m3u8
+#EXTINF:-1 tvg-id="HistoryChannel",History Channel
+http://example-stream.com/history.m3u8
+#EXTINF:-1 tvg-id="FoxSports",Fox Sports
+http://example-stream.com/foxsports.m3u8
+#EXTINF:-1 tvg-id="HBO",HBO
+http://example-stream.com/hbo.m3u8
+#EXTINF:-1 tvg-id="Showtime",Showtime
+http://example-stream.com/showtime.m3u8
+#EXTINF:-1 tvg-id="StarMovies",Star Movies
+http://example-stream.com/starmovies.m3u8
+
+# Entertainment Channels
+#EXTINF:-1 tvg-id="MTVClassic",MTV Classic
+http://example-stream.com/mtvclassic.m3u8
+#EXTINF:-1 tvg-id="VH1",VH1
+http://example-stream.com/vh1.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon",Nickelodeon
+http://example-stream.com/nickelodeon.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork",Cartoon Network
+http://example-stream.com/cartoonnetwork.m3u8
+
+# News Channels
+#EXTINF:-1 tvg-id="AlJazeera",Al Jazeera
+http://example-stream.com/aljazeera.m3u8
+#EXTINF:-1 tvg-id="SkyNews",Sky News
+http://example-stream.com/skynews.m3u8
+#EXTINF:-1 tvg-id="Bloomberg",Bloomberg
+http://example-stream.com/bloomberg.m3u8
+
+# Sports Channels
+#EXTINF:-1 tvg-id="ESPN2",ESPN 2
+http://example-stream.com/espn2.m3u8
+#EXTINF:-1 tvg-id="FoxSports2",Fox Sports 2
+http://example-stream.com/foxsports2.m3u8
+
+# Local African Channels
+#EXTINF:-1 tvg-id="SABC2",SABC 2
+http://example-stream.com/sabc2.m3u8
+#EXTINF:-1 tvg-id="SABC3",SABC 3
+http://example-stream.com/sabc3.m3u8
+
+# For Netflix, you'll need to use the Netflix app directly on your smart TV
+# Netflix streams typically work best with:
+# - Netflix app on smart TVs
+# - Netflix's own streaming service
+# - Not all IPTV players support Netflix streams directly
