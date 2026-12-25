@@ -1,0 +1,311 @@
+#EXTM3U
+
+# Netflix Movies & Shows
+#EXTINF:-1 tvg-id="NetflixMovie1",Netflix: Movie 1
+http://netflix-stream.example.com/movie1.m3u8
+#EXTINF:-1 tvg-id="NetflixMovie2",Netflix: Movie 2
+http://netflix-stream.example.com/movie2.m3u8
+#EXTINF:-1 tvg-id="NetflixShow1",Netflix: Show 1
+http://netflix-stream.example.com/show1.m3u8
+#EXTINF:-1 tvg-id="NetflixShow2",Netflix: Show 2
+http://netflix-stream.example.com/show2.m3u8
+
+# DStv Channels (South Africa)
+#EXTINF:-1 tvg-id="DSTVMovieRoom",DSTV: Movie Room
+http://za.cline.in:8888/DSTV/eab73dde155e4515a7066d1324f9084b/mpegts
+#EXTINF:-1 tvg-id="DSTV1Magic",DSTV: 1Magic
+http://za.cline.in:8888/DSTV/2a094aeb1f4744c5abfe056ad928db8c/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetMovies1HD",DSTV: M-Net Movies 1 HD
+http://za.cline.in:8888/DSTV/d7197942ef3b4533a7ed1d26f41b9d46/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetMovies1FHD",DSTV: M-Net Movies 1 FHD
+http://za.cline.in:8888/DSTV/1236d3dc9d789c5e018ef7244aaf7368/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetMovies2HD",DSTV: M-Net Movies 2 HD
+http://za.cline.in:8888/DSTV/a4ec39ad9b0f44cbbc4b672d0a005405/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetMovies2FHD",DSTV: M-Net Movies 2 FHD
+http://za.cline.in:8888/DSTV/4bda1286e2027357be421f6cb85e63a0/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetMovies3HD",DSTV: M-Net Movies 3 HD
+http://za.cline.in:8888/DSTV/85ddeeb965084270a9b9cfa247b7021e/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetMovies3FHD",DSTV: M-Net Movies 3 FHD
+http://za.cline.in:8888/DSTV/1422b3744a9735278706cd9eeceb4130/mpegts
+#EXTINF:-1 tvg-id="DSTVStudioUniversal",DSTV: Studio Universal
+http://za.cline.in:8888/DSTV/6975a820fd264af187f62de70f5d76a3/mpegts
+#EXTINF:-1 tvg-id="DSTVMEtv",DSTV: ME TV
+http://za.cline.in:8888/DSTV/e92fa1c779b54bbca2760522f73b06ec/mpegts
+#EXTINF:-1 tvg-id="DSTVUniversalTV",DSTV: Universal TV
+http://za.cline.in:8888/DSTV/6d11af4a5c31407c90d1e0468b8f625b/mpegts
+#EXTINF:-1 tvg-id="DSTVTelemundo",DSTV: Telemundo
+http://za.cline.in:8888/DSTV/0c2d61481fb046fd957fb47eb4689bfb/mpegts
+#EXTINF:-1 tvg-id="DSTVBBCBrit",DSTV: BBC Brit
+http://za.cline.in:8888/DSTV/d38465be4ee24e47a00237dca48d7c21/mpegts
+#EXTINF:-1 tvg-id="DSTVDiscoveryChannel",DSTV: Discovery Channel
+http://za.cline.in:8888/DSTV/a2301f0de5174b15a3cc0086b1689e26/mpegts
+#EXTINF:-1 tvg-id="DSTVComedyCentral",DSTV: Comedy Central
+http://za.cline.in:8888/DSTV/988771b34bc44f22886d8f29ac9d2bba/mpegts
+#EXTINF:-1 tvg-id="DSTVEEntertainment",DSTV: E! Entertainment Television
+http://za.cline.in:8888/DSTV/ec61ce86be5e4e86bfed47ccee968295/mpegts
+#EXTINF:-1 tvg-id="DSTVGinxEsports",DSTV: Ginx eSports TV
+http://za.cline.in:8888/DSTV/16e85dd8d0be45a68f29de83a04dd42f/mpegts
+#EXTINF:-1 tvg-id="DSTVBET",DSTV: BET
+http://za.cline.in:8888/DSTV/229ec623f22040faa9e00c237ff00d3f/mpegts
+#EXTINF:-1 tvg-id="DSTVMTV",DSTV: MTV
+http://za.cline.in:8888/DSTV/843a85885902478aa933c4db3bc5c715/mpegts
+#EXTINF:-1 tvg-id="DSTVNovelaMagic",DSTV: Novela Magic
+http://za.cline.in:8888/DSTV/61d349692deb4bc3a1e997ff46c207a0/mpegts
+#EXTINF:-1 tvg-id="DSTVCBSReality",DSTV: CBS Reality
+http://za.cline.in:8888/DSTV/ad7d7c39b3eb4ce0b303d26ab84db6ab/mpegts
+#EXTINF:-1 tvg-id="DSTVTLC",DSTV: TLC Entertainment
+http://za.cline.in:8888/DSTV/d24854f270a54719953b230f33cd3747/mpegts
+#EXTINF:-1 tvg-id="DSTVDiscoveryFamily",DSTV: Discovery Family
+http://za.cline.in:8888/DSTV/b0c101c4313948d8885bbf8a246b70c8/mpegts
+#EXTINF:-1 tvg-id="DSTVTNTAfrica",DSTV: TNT Africa
+http://za.cline.in:8888/DSTV/70ddb17da0324c85841806ad107cc340/mpegts
+#EXTINF:-1 tvg-id="DSTVeMovies",DSTV: eMovies
+http://za.cline.in:8888/DSTV/d3e38b2fedd6414388f38e8fb88f9cad/mpegts
+#EXTINF:-1 tvg-id="DSTVeMoviesExtra",DSTV: eMovies Extra
+http://za.cline.in:8888/DSTV/21c27500b5d7467396c47773940d934f/mpegts
+#EXTINF:-1 tvg-id="DSTVkykNET",DSTV: kykNET
+http://za.cline.in:8888/DSTV/abe5994d189a40beb51db15369e4bde7/mpegts
+#EXTINF:-1 tvg-id="DSTVkykNETKie",DSTV: kykNET & Kie
+http://za.cline.in:8888/DSTV/5125cb0ea0ee438096978d4eb2c5c718/mpegts
+#EXTINF:-1 tvg-id="DSTVkykNETNou",DSTV: kykNET Nou!
+http://za.cline.in:8888/DSTV/dcfa84d35c6b44489dd0a5925c315478/mpegts
+#EXTINF:-1 tvg-id="DSTVVIA",DSTV: VIA
+http://za.cline.in:8888/DSTV/9d13e4d6d45c491bafbad59f9839e0aa/mpegts
+#EXTINF:-1 tvg-id="DSTVfliekNET",DSTV: fliekNET
+http://za.cline.in:8888/DSTV/ea97d1f11ca24c91be2c1d026fe95380/mpegts
+#EXTINF:-1 tvg-id="DSTVAfricaMagicEpic",DSTV: AfricaMagic Epic
+http://za.cline.in:8888/DSTV/9908da19b50644d592c664ab5ca05ae5/mpegts
+#EXTINF:-1 tvg-id="DSTVAfricaMagicUrban",DSTV: Africa Magic Urban
+http://za.cline.in:8888/DSTV/a17405a47f2b43668983b93a0b47ee88/mpegts
+#EXTINF:-1 tvg-id="DSTVAfricaMagicFamily",DSTV: Africa Magic Family
+http://za.cline.in:8888/DSTV/abc333b65ec543f6bf769aaa770ae991/mpegts
+#EXTINF:-1 tvg-id="DSTVRealTime",DSTV: Real Time
+http://za.cline.in:8888/DSTV/f413c18cff79437fb248f236b5131f4f/mpegts
+#EXTINF:-1 tvg-id="DSTVMojaLove",DSTV: MojaLove
+http://za.cline.in:8888/DSTV/265a473307b5474890e89209a6cd4a6f/mpegts
+#EXTINF:-1 tvg-id="DSTVMzansiMagic",DSTV: Mzansi Magic
+http://za.cline.in:8888/DSTV/eb295b0750c5472a95407379c31bc78a/mpegts
+#EXTINF:-1 tvg-id="DSTVMzansiWethu",DSTV: Mzansi Wethu
+http://za.cline.in:8888/DSTV/2b892f4a91514c02b6e3d6dd4eefa866/mpegts
+#EXTINF:-1 tvg-id="DSTVMzansiBioskop",DSTV: Mzansi Bioskop
+http://za.cline.in:8888/DSTV/456d08f513d04dfaa9b5a7aa084ee8cc/mpegts
+#EXTINF:-1 tvg-id="DSTVZeeWorld",DSTV: Zee World
+http://za.cline.in:8888/DSTV/711825eb72b14e8e9c3f362f6eb011b4/mpegts
+#EXTINF:-1 tvg-id="DSTVStarLife",DSTV: Star Life
+http://za.cline.in:8888/DSTV/08d52215e9f54152814a19e2d139a6c0/mpegts
+#EXTINF:-1 tvg-id="DSTVROK",DSTV: ROK
+http://za.cline.in:8888/DSTV/1bf6867b2a1f43578c6bc844a14be27f/mpegts
+#EXTINF:-1 tvg-id="DSTVCBSJustice",DSTV: CBS Justice
+http://za.cline.in:8888/DSTV/8e055c00b1a345348f7a818415770792/mpegts
+#EXTINF:-1 tvg-id="DSTVInvestigationDiscovery",DSTV: Investigation Discovery
+http://za.cline.in:8888/DSTV/55b890b27389448eba9b9a9ad4b93608/mpegts
+#EXTINF:-1 tvg-id="DSTVBBCLifestyle",DSTV: BBC Lifestyle
+http://za.cline.in:8888/DSTV/f0b01393ae3249cca02e7d71b958d9ea/mpegts
+#EXTINF:-1 tvg-id="DSTVFoodNetwork",DSTV: Food Network
+http://za.cline.in:8888/DSTV/1e7b4fdcde4042cbb9b3390daa829edc/mpegts
+#EXTINF:-1 tvg-id="DSTVTheHomeChannel",DSTV: The Home Channel
+http://za.cline.in:8888/DSTV/db9e760f873c46c7820ea2415dd90a40/mpegts
+#EXTINF:-1 tvg-id="DSTVHGTV",DSTV: HGTV
+http://za.cline.in:8888/DSTV/a1b023a8e73944ba9de7d621ee8cdec2/mpegts
+#EXTINF:-1 tvg-id="DSTVTravelChannel",DSTV: Travel Channel
+http://za.cline.in:8888/DSTV/ae741844ec1947d0a8c6a95a84221875/mpegts
+#EXTINF:-1 tvg-id="DSTVPeopleWeather",DSTV: People's Weather
+http://za.cline.in:8888/DSTV/486b8b7eeb944b47bfd330d1d9675a23/mpegts
+#EXTINF:-1 tvg-id="DSTVNationalGeographic",DSTV: National Geographic
+http://za.cline.in:8888/DSTV/6c949e769cf24110bb28c28b41124a15/mpegts
+#EXTINF:-1 tvg-id="DSTVNationalGeographicWILD",DSTV: National Geographic WILD
+http://za.cline.in:8888/DSTV/962b202cd3944459a084f31fcb43c478/mpegts
+#EXTINF:-1 tvg-id="DSTVWildEarth",DSTV: WildEarth
+http://za.cline.in:8888/DSTV/d5498eb747e147099a1cddf5a5b79c95/mpegts
+#EXTINF:-1 tvg-id="DSTVBBCEarth",DSTV: BBC Earth
+http://za.cline.in:8888/DSTV/83f17af23e9049719145b7b5ef07377d/mpegts
+#EXTINF:-1 tvg-id="DSTVCuriosityChannel",DSTV: Curiosity Channel
+http://za.cline.in:8888/DSTV/5c966c69c02042a38ca26d709676d128/mpegts
+#EXTINF:-1 tvg-id="DSTVHISTORY",DSTV: HISTORY
+http://za.cline.in:8888/DSTV/8f90ebcd3b264ccfb857c6206f7d73f2/mpegts
+#EXTINF:-1 tvg-id="DSTVIgnition",DSTV: Ignition
+http://za.cline.in:8888/DSTV/b92237a0e3b94400b7af7e0386066277/mpegts
+#EXTINF:-1 tvg-id="DSTVSpiceTV",DSTV: Spice TV
+http://za.cline.in:8888/DSTV/89553393f65b443abbae6edc9fc7519d/mpegts
+#EXTINF:-1 tvg-id="DSTVSABC1",DSTV: SABC 1
+http://za.cline.in:8888/DSTV/e712ce6963674d8b9d9c1cf675722679/mpegts
+#EXTINF:-1 tvg-id="DSTVSABC2",DSTV: SABC 2
+http://za.cline.in:8888/DSTV/b73270c437814faea6107e468e321c80/mpegts
+#EXTINF:-1 tvg-id="DSTVSABC3",DSTV: SABC 3
+http://za.cline.in:8888/DSTV/ecc416562e1245bca1b0e778cba7ce75/mpegts
+#EXTINF:-1 tvg-id="DSTVeTV",DSTV: e.tv
+http://za.cline.in:8888/DSTV/ee54a0fdd2484b17b2a3170c593f1619/mpegts
+#EXTINF:-1 tvg-id="DSTVeTVExtra",DSTV: e.TV Extra
+http://za.cline.in:8888/DSTV/4c1782d5745b453c97b017dca0db9582/mpegts
+#EXTINF:-1 tvg-id="DSTVESPN",DSTV: ESPN
+http://za.cline.in:8888/DSTV/a995be3f277e44498320f83a2648d479/mpegts
+#EXTINF:-1 tvg-id="DSTVESPN2",DSTV: ESPN2
+http://za.cline.in:8888/DSTV/bdac286b35ae4ffabbcaaabe377d6771/mpegts
+#EXTINF:-1 tvg-id="DSTVRacing240",DSTV: Racing 240
+http://za.cline.in:8888/DSTV/640f0eb0412f4962a5d5625de342dd3b/mpegts
+#EXTINF:-1 tvg-id="DSTVSowetoTV",DSTV: Soweto TV
+http://za.cline.in:8888/DSTV/de5ba9c7ebc54ea28e81d1be4fb402df/mpegts
+#EXTINF:-1 tvg-id="DSTVBayTV",DSTV: Bay TV
+http://za.cline.in:8888/DSTV/a9d10da033434d178a8455046e1470f4/mpegts
+#EXTINF:-1 tvg-id="DSTV1KZN",DSTV: 1 KZN
+http://za.cline.in:8888/DSTV/039f82d8b1df4c12bea0af289d4f1d00/mpegts
+#EXTINF:-1 tvg-id="DSTVTshwaneTV",DSTV: Tshwane TV
+http://za.cline.in:8888/DSTV/3d8a823eb75045cf9e174523025a6886/mpegts
+#EXTINF:-1 tvg-id="DSTVCapeTownTV",DSTV: Cape Town TV
+http://za.cline.in:8888/DSTV/e4b0a7d04b0942fba873a46dfca85521/mpegts
+#EXTINF:-1 tvg-id="DSTVGauTV",DSTV: GauTV
+http://za.cline.in:8888/DSTV/e4c1a19983a249dea863908df576b2c7/mpegts
+#EXTINF:-1 tvg-id="DSTVLesthoTV",DSTV: Lesotho TV
+http://za.cline.in:8888/DSTV/2306dd3d1bc14f3a8cdb8e4c6d5b8b4b/mpegts
+#EXTINF:-1 tvg-id="DSTVCartoonNetwork",DSTV: Cartoon Network
+http://za.cline.in:8888/DSTV/370a209bdab646d9b8c05a9a3831f3a3/mpegts
+#EXTINF:-1 tvg-id="DSTVBoomerang",DSTV: Boomerang
+http://za.cline.in:8888/DSTV/383aa9816bbd49009ac0f2c540d2eabb/mpegts
+#EXTINF:-1 tvg-id="DSTVDisneyChannel",DSTV: Disney Channel
+http://za.cline.in:8888/DSTV/4d4c722f97ef4e0b8a34327793d72b0c/mpegts
+#EXTINF:-1 tvg-id="DSTVNickelodeon",DSTV: Nickelodeon
+http://za.cline.in:8888/DSTV/76fcac7a065c4620a663cc139dc12e5b/mpegts
+#EXTINF:-1 tvg-id="DSTVCbeebies",DSTV: Cbeebies
+http://za.cline.in:8888/DSTV/5cdf82940c9e44888c804287f01c49f6/mpegts
+#EXTINF:-1 tvg-id="DSTVNickJr",DSTV: Nick Jr
+http://za.cline.in:8888/DSTV/8a1d78a4e2b24875b1c93ec9fccee015/mpegts
+#EXTINF:-1 tvg-id="DSTVNickTOONS",DSTV: NickTOONS
+http://za.cline.in:8888/DSTV/20c971dd68d046f0bde32a0649f4d6b9/mpegts
+#EXTINF:-1 tvg-id="DSTVDisneyJunior",DSTV: Disney Junior
+http://za.cline.in:8888/DSTV/0250edde4d0c42f185607ff5aabd5293/mpegts
+#EXTINF:-1 tvg-id="DSTVJimJam",DSTV: JimJam
+http://za.cline.in:8888/DSTV/9539a361f2784d51b9319d49a386556d/mpegts
+#EXTINF:-1 tvg-id="DSTVeToonz",DSTV: eToonz
+http://za.cline.in:8888/DSTV/b8118bde23d24cc5b636e0dae41523bc/mpegts
+#EXTINF:-1 tvg-id="DSTVPBSKids",DSTV: PBS Kids
+http://za.cline.in:8888/DSTV/36f3f0ab935c499e83952eff6477b064/mpegts
+#EXTINF:-1 tvg-id="DSTVDaVinci",DSTV: Da Vinci
+http://za.cline.in:8888/DSTV/d110d1a3145645b88e3cf730997e21fc/mpegts
+#EXTINF:-1 tvg-id="DSTVMindset",DSTV: Mindset
+http://za.cline.in:8888/DSTV/d55129f05cfd46388d7a6c9ca404c906/mpegts
+#EXTINF:-1 tvg-id="DSTVChannelO",DSTV: Channel O
+http://za.cline.in:8888/DSTV/97a3c5edad8d44a98b60082cbd91aeda/mpegts
+#EXTINF:-1 tvg-id="DSTVMzansiMagicMusic",DSTV: Mzansi Magic Music
+http://za.cline.in:8888/DSTV/072d8582ffe04e4baf0a7ba008a0fd5f/mpegts
+#EXTINF:-1 tvg-id="DSTVMTVBase",DSTV: MTV Base
+http://za.cline.in:8888/DSTV/1eef36aa553746b4bf5734b7b33c0c94/mpegts
+#EXTINF:-1 tvg-id="DSTVMTVMusic24",DSTV: MTV Music 24
+http://za.cline.in:8888/DSTV/7f010a2c2d0a4fc8b1800b13c24a1aef/mpegts
+#EXTINF:-1 tvg-id="DSTVTRACEUrban",DSTV: TRACE Urban
+http://za.cline.in:8888/DSTV/38a564d0705249a4a217e5bac466b029/mpegts
+#EXTINF:-1 tvg-id="DSTVTRACEAfrica",DSTV: TRACE Africa
+http://za.cline.in:8888/DSTV/588bf8caab714db58a9a41b5d4c110d5/mpegts
+#EXTINF:-1 tvg-id="DSTVSOUNDCITY",DSTV: SOUNDCITY
+http://za.cline.in:8888/DSTV/9ec996d7ee72417ba20ba5fb0e7958f1/mpegts
+#EXTINF:-1 tvg-id="DSTVOneGospel",DSTV: One Gospel
+http://za.cline.in:8888/DSTV/7c2990bd41174604bc42d4fed92517db/mpegts
+#EXTINF:-1 tvg-id="DSTVTRACEGospel",DSTV: TRACE Gospel
+http://za.cline.in:8888/DSTV/d6c7b69a400f4b90a73fae6db4a12d68/mpegts
+#EXTINF:-1 tvg-id="DSTVDumisa",DSTV: Dumisa
+http://za.cline.in:8888/DSTV/d54727aac4a64d92821780e0f303a336/mpegts
+#EXTINF:-1 tvg-id="DSTVFAITH",DSTV: FAITH
+http://za.cline.in:8888/DSTV/2b6c2c5d17274577899633bd9b00596b/mpegts
+#EXTINF:-1 tvg-id="DSTVDaystar",DSTV: Daystar
+http://za.cline.in:8888/DSTV/4567156b9aa14eecb9c59e13f0ad712c/mpegts
+#EXTINF:-1 tvg-id="DSTVTBNAfrica",DSTV: TBN Africa
+http://za.cline.in:8888/DSTV/ef6c26fe2f924787855e6ea889f2b15a/mpegts
+#EXTINF:-1 tvg-id="DSTVITVNetworks",DSTV: iTV Networks
+http://za.cline.in:8888/DSTV/3902032e862d4146bb667dfd590aced1/mpegts
+#EXTINF:-1 tvg-id="DSTVEmmanuelTV",DSTV: Emmanuel TV
+http://za.cline.in:8888/DSTV/b621dbb5a70c4be99ce92b6d31fbdd72/mpegts
+#EXTINF:-1 tvg-id="DSTVBBCWorldNews",DSTV: BBC World News
+http://za.cline.in:8888/DSTV/91a7da2c2dc44d2e82f6219d23ad733f/mpegts
+#EXTINF:-1 tvg-id="DSTVCNNInternational",DSTV: CNN International
+http://za.cline.in:8888/DSTV/e28667e66adb4fb9b0003f460daba414/mpegts
+#EXTINF:-1 tvg-id="DSTVSkyNews",DSTV: Sky News
+http://za.cline.in:8888/DSTV/55b623481fe64e2aa9e5a9296aa47456/mpegts
+#EXTINF:-1 tvg-id="DSTVeNCA",DSTV: eNCA
+http://za.cline.in:8888/DSTV/eb0777b1b213454995133ed93d0de4e8/mpegts
+#EXTINF:-1 tvg-id="DSTVSABCNews",DSTV: SABC News
+http://za.cline.in:8888/DSTV/6b58880d3f604a24bace0f37c0495218/mpegts
+#EXTINF:-1 tvg-id="DSTVNewzroomAfrika",DSTV: Newzroom Afrika
+http://za.cline.in:8888/DSTV/3eaaa8dc1ce148e99f0e8c1e12f3d7e5/mpegts
+#EXTINF:-1 tvg-id="DSTVAlJazeera",DSTV: Al Jazeera
+http://za.cline.in:8888/DSTV/439b1abf601f41bd9add1a7c08f7426f/mpegts
+#EXTINF:-1 tvg-id="DSTVRussiaToday",DSTV: Russia Today
+http://za.cline.in:8888/DSTV/73a5fca167ce476dae5673560b334194/mpegts
+#EXTINF:-1 tvg-id="DSTVParliamentaryService",DSTV: Parliamentary Service
+http://za.cline.in:8888/DSTV/91b5cc83444644609d43100177e9a19d/mpegts
+#EXTINF:-1 tvg-id="DSTVCGTNNews",DSTV: CGTN News
+http://za.cline.in:8888/DSTV/e578fb738f96490c8e95e6976dffb329/mpegts
+#EXTINF:-1 tvg-id="DSTVCNBCAfrica",DSTV: CNBC Africa
+http://za.cline.in:8888/DSTV/95483d17e76046e9af5905943a3f40d8/mpegts
+#EXTINF:-1 tvg-id="DSTVBloomberg",DSTV: Bloomberg
+http://za.cline.in:8888/DSTV/02ac838d24114a5e82c016f102b921a0/mpegts
+#EXTINF:-1 tvg-id="DSTVBusinessDayTV",DSTV: Business Day TV
+http://za.cline.in:8888/DSTV/c54c732c61dd468fabdc49af451dfc98/mpegts
+#EXTINF:-1 tvg-id="DSTVNDTV247",DSTV: NDTV247
+http://za.cline.in:8888/DSTV/f3bd787e526d4c29a5c732268ea7f85f/mpegts
+#EXTINF:-1 tvg-id="DSTVEuroNews",DSTV: EuroNews
+http://za.cline.in:8888/DSTV/02256254f0834a66927e5769793fa0ef/mpegts
+#EXTINF:-1 tvg-id="DSTVafricanews",DSTV: africanews
+http://za.cline.in:8888/DSTV/ee6abebd1025452e989d9738445cfeae/mpegts
+#EXTINF:-1 tvg-id="DSTVRAIItalia",DSTV: RAI Italia
+http://za.cline.in:8888/DSTV/6c4ac6dd57814913b1c499e65e7e201c/mpegts
+#EXTINF:-1 tvg-id="DSTVNHK",DSTV: NHK
+http://za.cline.in:8888/DSTV/285166d87e424dfe964bf4862bd58f49/mpegts
+#EXTINF:-1 tvg-id="DSTVDeutscheWelle",DSTV: Deutsche Welle
+http://za.cline.in:8888/DSTV/98facd642cf54fd2a0f1614f981ee1bf/mpegts
+#EXTINF:-1 tvg-id="DSTVCCTV4",DSTV: CCTV 4
+http://za.cline.in:8888/DSTV/e0da90437410405d86944f800dc677ff/mpegts
+#EXTINF:-1 tvg-id="DSTVRTPInternacional",DSTV: RTP Internacional
+http://za.cline.in:8888/DSTV/49e4281992b64c95b3b73732550df95b/mpegts
+#EXTINF:-1 tvg-id="DSTVKIX",DSTV: KIX
+http://za.cline.in:8888/DSTV/03aef2839dcaa3a35e1cf71e8d6af68c/mpegts
+#EXTINF:-1 tvg-id="DSTVtlnovelas",DSTV: tlnovelas
+http://za.cline.in:8888/DSTV/adcbcdd2c9860067a27ba1757ac4e917/mpegts
+#EXTINF:-1 tvg-id="DSTVMaishaMMovies",DSTV: Maisha M Movies
+http://za.cline.in:8888/DSTV/b52774e765449b94db867b30d1d59c34/mpegts
+#EXTINF:-1 tvg-id="DSTVHolidayChannel",DSTV: Holiday Channel
+http://za.cline.in:8888/DSTV/96d812576a598f8e44bc3be1394755d9/mpegts
+#EXTINF:-1 tvg-id="DSTVMpumaKapa",DSTV: MpumaKapa
+http://za.cline.in:8888/DSTV/7d6b790ae3736a090ce5841268f5fadf/mpegts
+#EXTINF:-1 tvg-id="DSTVHoney",DSTV: Honey
+http://za.cline.in:8888/DSTV/d905b230500dd89789120439b44776e3/mpegts
+#EXTINF:-1 tvg-id="DSTVMNetWest",DSTV: M-Net West
+http://za.cline.in:8888/DSTV/198cde58b53aa5f98fd7f3781beff5d5/mpegts
+#EXTINF:-1 tvg-id="DSTVNTAi",DSTV: NTAi
+http://za.cline.in:8888/DSTV/ce6de0317ffeca5c627f0270eba84089/mpegts
+#EXTINF:-1 tvg-id="DSTV Silverbird",DSTV: Silverbird
+http://za.cline.in:8888/DSTV/14b7012b317fe35798a13409ebd48ca6/mpegts
+#EXTINF:-1 tvg-id="DSTVMetroTV",DSTV: Metro TV
+http://za.cline.in:8888/DSTV/fd747b6d8cb4865bf12aaa1c5496b0d8/mpegts
+#EXTINF:-1 tvg-id="DSTVGTv",DSTV: GTV
+http://za.cline.in:8888/DSTV/7364683be97dbd01aa3dd4786fdfbb21/mpegts
+#EXTINF:-1 tvg-id="DSTVTV3",DSTV: TV3
+http://za.cline.in:8888/DSTV/f3eb42286b515b3e380e59378ebfd77a/mpegts
+#EXTINF:-1 tvg-id="DSTVADOMTV",DSTV: ADOM TV
+http://za.cline.in:8888/DSTV/669e8d13e8a75c3b6b88968dd7f64498/mpegts
+#EXTINF:-1 tvg-id="DSTVJOYNEWS",DSTV: JOY NEWS
+http://za.cline.in:8888/DSTV/15f80cdd7ff57fd1e8e3fedbcf0b0abe/mpegts
+#EXTINF:-1 tvg-id="DSTVJoyPrime",DSTV: Joy Prime
+http://za.cline.in:8888/DSTV/70af4b674111e72cbd202d9142378d43/mpegts
+#EXTINF:-1 tvg-id="DSTVGhanaLearningTV",DSTV: Ghana Learning TV
+http://za.cline.in:8888/DSTV/da0df3a12fe235cc2305b53029ea8cc9/mpegts
+#EXTINF:-1 tvg-id="DSTVUTV",DSTV: UTV
+http://za.cline.in:8888/DSTV/e47124c83e72135041f9ab715224b30d/mpegts
+#EXTINF:-1 tvg-id="DSTVGHOneTV",DSTV: GHOne TV
+http://za.cline.in:8888/DSTV/2f18e08de26c20b3f893b65e5606351a/mpegts
+#EXTINF:-1 tvg-id="DSTVChannels",DSTV: Channels
+http://za.cline.in:8888/DSTV/fc5b489c4c68774c86a925dd7244e37f/mpegts
+#EXTINF:-1 tvg-id="DSTVAIT",DSTV: AIT
+http://za.cline.in:8888/DSTV/c74aadc9055029d1b1c51e0d532e5955/mpegts
+#EXTINF:-1 tvg-id="DSTVLagosTV",DSTV: Lagos TV
+http://za.cline.in:8888/DSTV/2bfdd2332a544fe6bff4e8b3d97ea6b7/mpegts
+#EXTINF:-1 tvg-id="DSTVONTVMAX",DSTV: ONTV MAX
+http://za.cline.in:8888/DSTV/b19107daf8904b7226babdcd3ac086bd/mpegts
+#EXTINF:-1 tvg-id="DSTVGalaxy",DSTV: Galaxy
+http://za.cline.in:8888/DSTV/169e215a3fed1244bb01c80786d0a289/mpegts
+#EXTINF:-1 tvg-id="DSTVWazobiaMax",DSTV: Wazobia Max
+http://za.cline.in:8888/DSTV/ba20f432bdaea0873c3bbde0bd5f2ad4/mpegts
+#EXTINF:-1 tvg-id="DSTVOGTV",DSTV: OGTV
+http://za.cline.in:8888/DSTV/69c3689516e4335fecde3e02d7e2bfeb/mpegts
+#EXTINF:-1 tvg-id="DSTVArewa24",DSTV: Arewa 24
+http://za.cline.in:8888/DSTV/c5c48ae0254b1aea61ae94f43f4f3b5d/mpegts
+#EXTINF:-1 tvg-id="DSTVwapTV",DSTV: wapTV
+http://za.cline.in:8888/DSTV/7b4b3dd869f1bbd3d801b501d0081108/mpegts
